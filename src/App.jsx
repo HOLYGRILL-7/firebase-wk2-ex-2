@@ -1,7 +1,10 @@
-import { useState } from 'react'; // Import useState for managing users state
+// import { useState } from 'react'; // Import useState for managing users state
+import React from 'react';
 import Form from './components/form'; // Import Form component for adding new users
 import List from './components/userList'; // Import List component for displaying users
-import { v4 as uuidv4 } from 'uuid';
+// import { v4 as uuidv4 } from 'uuid';
+import SignIn from './Auth/SignIn';
+import SignUp from './Auth/SignUp';
 
 // App component manages the user list and provides functions for adding, editing, and deleting users
 const App = () => {
@@ -58,6 +61,8 @@ const App = () => {
       {/* List component to display users, passing users array and edit/delete functions */}
       {/* <List usersList={users} editedUser={editUser} deletedUser={deleteUser} /> */}
        <List  />
+       <SignIn />
+       <SignUp />
     </div>
   );
 };
